@@ -1,0 +1,56 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.custom-heading {
+  font-size: clamp(2rem, 6vw, 6rem);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8), 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.custom-error {
+  color: red;
+  font-weight: bold;
+  padding-left: 10px;
+}
+
+.form-control.is-invalid {
+  border-color: red;
+}
+
+.offcanvas {
+  transition: transform 0.3s ease-in-out;
+}
+
+.btn-primary {
+  margin: 1em;
+}
+
+.carousel-inner {
+  width: 450px;
+  height: 450px;
+}
+
+.carousel-caption {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8), 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-caption h2 {
+  font-size: 1.2rem;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+}
+
+.needs-validation {
+  display: flex;
+  align-items: flex-end;
+}/*# sourceMappingURL=style.css.map */
